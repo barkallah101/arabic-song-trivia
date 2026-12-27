@@ -1,0 +1,15 @@
+[
+  { "id": "demo", "emoji": "🎹", "names": { "en": "Demo tunes", "fr": "Airs de démo", "ar": "ألحان تجريبية" } },
+  { "id": "spacetoon", "emoji": "🚀", "names": { "en": "Spacetoon", "fr": "Spacetoon", "ar": "سبيستون" } },
+  { "id": "sherine", "emoji": "🌹", "names": { "en": "Sherine", "fr": "Sherine", "ar": "شيرين" } },
+  { "id": "tounsi", "emoji": "🇹🇳", "names": { "en": "Tounsi", "fr": "Tounsi", "ar": "تونسي" } },
+  { "id": "nancy", "emoji": "💃", "names": { "en": "Nancy Ajram", "fr": "Nancy Ajram", "ar": "نانسي عجرم" } },
+  { "id": "amrdiab", "emoji": "🕶️", "names": { "en": "Amr Diab", "fr": "Amr Diab", "ar": "عمرو دياب" } },
+  { "id": "tamer", "emoji": "🎤", "names": { "en": "Tamer Hosny", "fr": "Tamer Hosny", "ar": "تامر حسني" } },
+  { "id": "fairuz", "emoji": "🌲", "names": { "en": "Fairuz", "fr": "Fairouz", "ar": "فيروز" } },
+  { "id": "umkulthum", "emoji": "🌙", "names": { "en": "Umm Kulthum", "fr": "Oum Kalthoum", "ar": "أم كلثوم" } },
+  { "id": "classics", "emoji": "📻", "names": { "en": "Arabic classics", "fr": "Classiques arabes", "ar": "الزمن الجميل" } },
+  { "id": "ramadan", "emoji": "🏮", "names": { "en": "Ramadan songs", "fr": "Chansons du Ramadan", "ar": "أغاني رمضان" } },
+  { "id": "cartoon", "emoji": "🧸", "names": { "en": "Cartoon nostalgia", "fr": "Nostalgie dessins animés", "ar": "ذكريات الكرتون" } },
+  { "id": "hits2000", "emoji": "💿", "names": { "en": "2000s Arabic hits", "fr": "Tubes arabes 2000", "ar": "أغاني الألفينات" } }
+]
